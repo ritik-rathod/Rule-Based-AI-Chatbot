@@ -254,21 +254,5 @@ These can be explored in upcoming DecodeLabs projects:
 
 ---
 
-## 📄 License
-
-This project is created for educational purposes as part of the **DecodeLabs AI Industrial Training Program**.
-
----
-
-## 📞 Contact — DecodeLabs
-
-| Channel | Details |
-|---------|---------|
-| 📞 Phone | +91 89330 06408 |
-| ✉️ Email | decodelabs.tech@gmail.com |
-| 🌐 Website | www.decodelabs.tech |
-| 📍 Location | Greater Lucknow, India |
-
----
 
 > *"An LLM without rules is a hallucination engine. Today, we build the skeleton that holds the intelligence."* — DecodeLabs Project 1
