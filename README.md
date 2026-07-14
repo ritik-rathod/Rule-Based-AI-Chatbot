@@ -255,4 +255,3 @@ These can be explored in upcoming DecodeLabs projects:
 ---
 
 
-> *"An LLM without rules is a hallucination engine. Today, we build the skeleton that holds the intelligence."* — DecodeLabs Project 1
